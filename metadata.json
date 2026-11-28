@@ -1,0 +1,6 @@
+{
+  "name": "Skinfusion",
+  "description": "Minimalist hydrocolloid acne patch storefront for daytime wear and overnight healing, featuring multi-pack bundles, AI-enhanced product descriptions, progress tracking, one-click digital wallet checkout, and real-time international shipping updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
